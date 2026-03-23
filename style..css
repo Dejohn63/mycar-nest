@@ -1,0 +1,90 @@
+:root {
+  --dark-blue: #041627bd;
+  --orange: #430d9b;
+  --black:var(--black)
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color:aliceblue;
+}
+
+header {
+  background-color: var(--dark-blue);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 16px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.container h2 {
+  text-align: center;
+  font-size: 28px;
+  color: var(--dark-blue);
+  margin-bottom: 30px;
+}
+
+.car-card {
+  background-color: white;
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border-left: 5px solid var(--orange)
+  border-right: 5px solid var(--orange);
+  border-bottom: 5px solid var(--orange);
+  border-top: 5px solid var(--orange);
+  box-shadow: 0 4px 10px rgba(:blank)
+}
+
+.car-card h3 {
+  color: var(--dark-blue);
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-family: 'Times New Roman', Times, serif;
+
+.car-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+car-card {
+  transition: all 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  background-color: var(--dark-blue);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  font-size: 14px;
+}
